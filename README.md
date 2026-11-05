@@ -10,8 +10,8 @@ Companion code for the *Compose Deep Dives* article series (Turkish: *Compose'un
 
 | # | Topic | Article | Code |
 |---|-------|---------|------|
-| 01 | Modifier.Node: the heart of the modifier system | [Medium](https://medium.com/@tugbacevizci) | [`samples/modifier-node`](samples/modifier-node) |
-| 02 | Input System: touch, focus and keyboard | [Medium](https://medium.com/@tugbacevizci) | [`samples/input-system`](samples/input-system) |
+| 01 | Writing custom modifiers with Modifier.Node | [EN](https://medium.com/@tugbacevizci/compose-deep-dives-1-writing-custom-modifiers-with-modifier-node-1f4ebfcf5502) · [TR](https://medium.com/@tugbacevizci/composeun-derinlikleri-1-modifier-node-ile-custom-modifier-yazmak-b16a1ac67fc1) | [`samples/modifier-node`](samples/modifier-node) |
+| 02 | Input system: touch, focus and keyboard | [TR](https://medium.com/@tugbacevizci/composeun-derinlikleri-2-dokunma-focus-ve-klavye-888e60b9b1dc) | [`samples/input-system`](samples/input-system) |
 | 03 | Layout Engine: measure and placement | Coming soon | – |
 | 04 | Recomposition: when does Compose run? | Coming soon | – |
 | 05 | Snapshot System: how Compose sees state changes | Coming soon | – |
