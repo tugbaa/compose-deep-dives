@@ -25,6 +25,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import io.github.tugbaa.composedeepdives.inputsystem.InputSystemSample
+import io.github.tugbaa.composedeepdives.layoutengine.LayoutEngineSample
 import io.github.tugbaa.composedeepdives.modifiernode.ModifierNodeSample
 
 /** One entry per article in the series. Add new samples here, in series order. */
@@ -37,6 +38,7 @@ private data class Sample(
 private val samples = listOf(
     Sample(1, "Modifier.Node") { ModifierNodeSample() },
     Sample(2, "Input System") { InputSystemSample() },
+    Sample(3, "Layout Engine") { LayoutEngineSample() },
 )
 
 class MainActivity : ComponentActivity() {

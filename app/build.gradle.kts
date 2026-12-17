@@ -33,6 +33,7 @@ kotlin {
 dependencies {
     implementation(project(":samples:modifier-node"))
     implementation(project(":samples:input-system"))
+    implementation(project(":samples:layout-engine"))
 
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
